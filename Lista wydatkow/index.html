@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista wydatkow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Lista wydatków</h1>
+
+    <input type="text" id="name" placeholder="Nazwa wydatku">
+    <input type="number" id="price" placeholder="Kwota">
+
+    <select id="category">
+        <option value="Jedzenie">Jedzenie</option>
+        <option value="Transport">Transport</option>
+        <option value="Zakupy">Zakupy</option>
+        <option value="Inne">Inne</option>
+    </select>
+
+    <button id="addButton">Dodaj wydatek</button>
+
+    <br><br>
+
+    <select id="filter">
+        <option value="Wszystkie">Wszystkie kategorie</option>
+        <option value="Jedzenie">Jedzenie</option>
+        <option value="Transport">Transport</option>
+        <option value="Zakupy">Zakupy</option>
+        <option value="Inne">Inne</option>
+    </select>
+
+    <ul id="expenseList"></ul>
+
+    <p>Suma wydatków: <span id="total">0</span> zł</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
