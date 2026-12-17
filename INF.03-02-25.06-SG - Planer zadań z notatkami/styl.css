@@ -1,21 +1,33 @@
 body {
     font-family: Verdana;
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
 }
 aside {
     width: 20%;
     height: 610px;
+    float: left;
 }
 img {
     width: 100%;
     height: 610px;
 }
+.wraper {
+    width: 100%;
+    height: 100%;
+}
 header,footer,nav {
+    display: flex;
     background-color: mediumpurple;
     color: white;
     height: 50px;
-    width: 80%;
+    width: 100%;
     text-align: center;
     text-shadow: 4px 4px dimgray;
+    align-items: center;
+    justify-content: center;
 }
 nav {
     padding-top: 10px;
@@ -23,7 +35,7 @@ nav {
 }
 main {
     background-color: thistle;
-    width: 80%;
+    width: 100%;
     height: 450px;
     overflow-y: auto;
 }
@@ -43,6 +55,9 @@ ol {
 }
 li {
     padding: 10px;
+display: flex;
+align-items: center;
+justify-content: space-between;
 }
 li:nth-child(even){
     background-color: #DDCADD;
